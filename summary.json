@@ -721,7 +721,7 @@
   },
   {
     "id": "https://github.com/WebKit/standards-positions/issues/40",
-    "position": null,
+    "position": "support",
     "venues": [
       "W3C"
     ],
@@ -1279,8 +1279,11 @@
       "Other"
     ],
     "concerns": [
+      "compatibility",
       "interoperability",
-      "privacy"
+      "privacy",
+      "security",
+      "use cases"
     ],
     "topics": [
       "networking",
@@ -7807,7 +7810,7 @@
   },
   {
     "id": "https://github.com/WebKit/standards-positions/issues/464",
-    "position": null,
+    "position": "oppose",
     "venues": [
       "WHATWG",
       "Other"
@@ -8252,26 +8255,6 @@
     "tag": null,
     "mozilla": "https://github.com/mozilla/standards-positions/issues/1224",
     "bugzilla": null,
-    "radar": null
-  },
-  {
-    "id": "https://github.com/WebKit/standards-positions/issues/490",
-    "position": null,
-    "venues": [
-      "W3C"
-    ],
-    "concerns": [],
-    "topics": [
-      "svg"
-    ],
-    "title": "Support async attribute on svg <script> element",
-    "url": "https://svgwg.org/svg2-draft/interact.html#ScriptElement",
-    "github": null,
-    "issues": "https://issues.chromium.org/issues/40067618",
-    "explainer": null,
-    "tag": null,
-    "mozilla": null,
-    "bugzilla": "https://bugs.webkit.org/show_bug.cgi?id=75659",
     "radar": null
   },
   {

@@ -7339,6 +7339,17 @@
     },
     "labels": [
       {
+        "id": 4278041383,
+        "node_id": "LA_kwDOHk513M7-_bsn",
+        "url": "https://api.github.com/repos/WebKit/standards-positions/labels/position:%20support",
+        "name": "position: support",
+        "color": "008026",
+        "default": false,
+        "description": "",
+        "archived_at": null,
+        "archived_by": null
+      },
+      {
         "id": 4278048526,
         "node_id": "LA_kwDOHk513M7-_dcO",
         "url": "https://api.github.com/repos/WebKit/standards-positions/labels/topic:%20media",
@@ -7372,7 +7383,7 @@
         "archived_by": null
       }
     ],
-    "state": "open",
+    "state": "closed",
     "locked": false,
     "assignees": [
       {
@@ -7400,8 +7411,8 @@
     "milestone": null,
     "comments": 1,
     "created_at": "2022-07-27T22:44:00Z",
-    "updated_at": "2026-11-20T15:16:12Z",
-    "closed_at": null,
+    "updated_at": "2026-12-02T13:42:16Z",
+    "closed_at": "2026-12-02T13:42:16Z",
     "assignee": {
       "login": "jernoble",
       "id": 1557428,
@@ -7426,7 +7437,11 @@
     "author_association": "NONE",
     "issue_field_values": [],
     "type": null,
-    "status": null,
+    "status": {
+      "id": 5,
+      "name": "Done",
+      "category": "completed"
+    },
     "active_lock_reason": null,
     "sub_issues_summary": {
       "total": 0,
@@ -7440,7 +7455,27 @@
       "total_blocking": 0
     },
     "body": "## Request for position on an emerging web specification\r\n\r\n* WebKittens who can provide input: @jernoble @jyavenard \r\n\r\n### Information about the spec\r\n\r\n* Spec Title: Media Source Extensions, specifically the sub-feature in MSEv2, \"MSE-in-Workers\"\r\n* Spec URL: https://www.w3.org/TR/media-source-2/ \r\n* GitHub repository: https://github.com/w3c/media-source/\r\n* Issue Tracker (if not the repository's issue tracker): https://github.com/w3c/media-source/issues/175\r\n* Explainer: https://github.com/wicg/media-source/blob/mse-in-workers-using-handle/mse-in-workers-using-handle-explainer.md\r\n\r\n### Design reviews and vendor positions\r\n\r\n* TAG Design Review: https://github.com/w3ctag/design-reviews/issues/656\r\n* Mozilla standards-positions issue: https://github.com/mozilla/standards-positions/issues/547\r\n\r\n### Anything else we need to know\r\n\r\nSee also the previous request for position in 2021 on the webkit-dev list: https://lists.webkit.org/pipermail/webkit-dev/2021-June/031916.html\r\n\r\nThis feature addition to the Media Source Extensions specification enables web apps to use the MSE API in a DedicatedWorker. The app can attach a worker MediaSource object to a window/main context HTMLMediaElement by obtaining a `MediaSourceHandle` from the MediaSource object, transferring it to the window/main context, and setting that handle on the media element's `srcObject` attribute. This feature's specification has iterated in the W3C Media Workgroup, and has incorporated all feedback received to date. Experimental implementation in Chrome has already been reported to produce strongly positive metrics improvements by at least one origin trial site, due to the ability to perform media fetching and buffering in a worker context without blocking so much on a busy main/window context.",
-    "closed_by": null,
+    "closed_by": {
+      "login": "annevk",
+      "id": 1544111,
+      "node_id": "MDQ6VXNlcjE1NDQxMTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1544111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/annevk",
+      "html_url": "https://github.com/annevk",
+      "followers_url": "https://api.github.com/users/annevk/followers",
+      "following_url": "https://api.github.com/users/annevk/following{/other_user}",
+      "gists_url": "https://api.github.com/users/annevk/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/annevk/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/annevk/subscriptions",
+      "organizations_url": "https://api.github.com/users/annevk/orgs",
+      "repos_url": "https://api.github.com/users/annevk/repos",
+      "events_url": "https://api.github.com/users/annevk/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/annevk/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
     "reactions": {
       "url": "https://api.github.com/repos/WebKit/standards-positions/issues/40/reactions",
       "total_count": 0,
@@ -7455,7 +7490,7 @@
     },
     "timeline_url": "https://api.github.com/repos/WebKit/standards-positions/issues/40/timeline",
     "performed_via_github_app": null,
-    "state_reason": null,
+    "state_reason": "completed",
     "pinned_comment": null
   },
   {
@@ -12940,6 +12975,17 @@
         "archived_by": null
       },
       {
+        "id": 4278052076,
+        "node_id": "LA_kwDOHk513M7-_eTs",
+        "url": "https://api.github.com/repos/WebKit/standards-positions/labels/concerns:%20compatibility",
+        "name": "concerns: compatibility",
+        "color": "f5a9b8",
+        "default": false,
+        "description": "This proposal may create a compatibility risk for existing sites",
+        "archived_at": null,
+        "archived_by": null
+      },
+      {
         "id": 4278052851,
         "node_id": "LA_kwDOHk513M7-_efz",
         "url": "https://api.github.com/repos/WebKit/standards-positions/labels/concerns:%20interoperability",
@@ -12962,6 +13008,17 @@
         "archived_by": null
       },
       {
+        "id": 4278053585,
+        "node_id": "LA_kwDOHk513M7-_erR",
+        "url": "https://api.github.com/repos/WebKit/standards-positions/labels/concerns:%20security",
+        "name": "concerns: security",
+        "color": "f5a9b8",
+        "default": false,
+        "description": "This proposal may cause security risk if implemented",
+        "archived_at": null,
+        "archived_by": null
+      },
+      {
         "id": 4278555289,
         "node_id": "LA_kwDOHk513M7_BZKZ",
         "url": "https://api.github.com/repos/WebKit/standards-positions/labels/topic:%20http",
@@ -12980,6 +13037,17 @@
         "color": "0052cc",
         "default": false,
         "description": "Proposal is incubated in the Web Incubator Community Group",
+        "archived_at": null,
+        "archived_by": null
+      },
+      {
+        "id": 4575489249,
+        "node_id": "LA_kwDOHk513M8AAAABELhs4Q",
+        "url": "https://api.github.com/repos/WebKit/standards-positions/labels/concerns:%20use%20cases",
+        "name": "concerns: use cases",
+        "color": "f5a9b8",
+        "default": false,
+        "description": "The use case for this proposal are not stated or are unclear",
         "archived_at": null,
         "archived_by": null
       },
@@ -13053,9 +13121,9 @@
       }
     ],
     "milestone": null,
-    "comments": 14,
+    "comments": 15,
     "created_at": "2022-10-07T13:17:29Z",
-    "updated_at": "2026-10-09T00:16:26Z",
+    "updated_at": "2026-12-03T03:51:37Z",
     "closed_at": null,
     "assignee": {
       "login": "hober",
@@ -56985,8 +57053,8 @@
     "closed_by": null,
     "reactions": {
       "url": "https://api.github.com/repos/WebKit/standards-positions/issues/330/reactions",
-      "total_count": 1,
-      "+1": 1,
+      "total_count": 2,
+      "+1": 2,
       "-1": 0,
       "laugh": 0,
       "hooray": 0,
@@ -71002,13 +71070,13 @@
     },
     "reactions": {
       "url": "https://api.github.com/repos/WebKit/standards-positions/issues/435/reactions",
-      "total_count": 9,
-      "+1": 5,
+      "total_count": 7,
+      "+1": 4,
       "-1": 0,
       "laugh": 0,
       "hooray": 0,
       "confused": 0,
-      "heart": 4,
+      "heart": 3,
       "rocket": 0,
       "eyes": 0
     },
@@ -74617,6 +74685,17 @@
     },
     "labels": [
       {
+        "id": 4278043765,
+        "node_id": "LA_kwDOHk513M7-_cR1",
+        "url": "https://api.github.com/repos/WebKit/standards-positions/labels/position:%20oppose",
+        "name": "position: oppose",
+        "color": "e40303",
+        "default": false,
+        "description": "",
+        "archived_at": null,
+        "archived_by": null
+      },
+      {
         "id": 4278046994,
         "node_id": "LA_kwDOHk513M7-_dES",
         "url": "https://api.github.com/repos/WebKit/standards-positions/labels/topic:%20html",
@@ -74705,19 +74784,23 @@
         "archived_by": null
       }
     ],
-    "state": "open",
+    "state": "closed",
     "locked": false,
     "assignees": [],
     "milestone": null,
-    "comments": 13,
+    "comments": 14,
     "created_at": "2025-02-20T23:45:47Z",
-    "updated_at": "2026-08-20T16:07:45Z",
-    "closed_at": null,
+    "updated_at": "2026-12-02T06:20:11Z",
+    "closed_at": "2026-12-02T06:20:11Z",
     "assignee": null,
     "author_association": "NONE",
     "issue_field_values": [],
     "type": null,
-    "status": null,
+    "status": {
+      "id": 5,
+      "name": "Done",
+      "category": "completed"
+    },
     "active_lock_reason": null,
     "sub_issues_summary": {
       "total": 0,
@@ -74731,7 +74814,27 @@
       "total_blocking": 0
     },
     "body": "### WebKittens\n\n@annevk, @nt1m \n\n### Title of the proposal\n\nThe `interestfor` attribute\n\n### URL to the spec\n\nhttps://github.com/whatwg/html/pull/11006\n\n### URL to the spec's repository\n\nhttps://github.com/whatwg/html\n\n### Issue Tracker URL\n\n_No response_\n\n### Explainer URL\n\nhttps://open-ui.org/components/interest-invokers.explainer/\n\n### TAG Design Review URL\n\nhttps://github.com/w3ctag/design-reviews/issues/1058\n\n### Mozilla standards-positions issue URL\n\nhttps://github.com/mozilla/standards-positions/issues/1181\n\n### WebKit Bugzilla URL\n\n_No response_\n\n### Radar URL\n\n_No response_\n\n### Description\n\nSee also, https://github.com/whatwg/html/issues/10309, which has [reached](https://github.com/whatwg/html/issues/10309#issuecomment-2657251505) Stage 1 of the WHATWG.\n\nThis is closely related to both the [popover=hint](https://html.spec.whatwg.org/multipage/popover.html#attr-popover-hint) feature, the [commandfor attribute](https://html.spec.whatwg.org/multipage/form-elements.html#attr-button-commandfor), and the [anchor positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning) API. This API (`interestfor`) is the final piece needed in order to unlock the ability to declaratively build tooltips, hovercards, and menus that are triggered by mouse-hover or keyboard/touchscreen.\n\nI am requesting standards positions early in the process, in the hopes of getting valuable technical input on the shape of this API. The current [explainer](https://open-ui.org/components/interest-invokers.explainer/) has the latest plan, but that's evolving rapidly. While there is a very draft spec PR, it doesn't yet contain all of the details, so the explainer should be the source of truth for now. Your input is appreciated now, as critical decisions are being made. \n\nIf you'd like to try out a prototype implementation, Chrome Canary with \"Experimental Web Platform Features\" enabled can be used with this quick demo: https://jsbin.com/cosusih/edit?html,output. Note that touchscreen behaviors have not yet been implemented, and details are again changing rapidly.",
-    "closed_by": null,
+    "closed_by": {
+      "login": "annevk",
+      "id": 1544111,
+      "node_id": "MDQ6VXNlcjE1NDQxMTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1544111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/annevk",
+      "html_url": "https://github.com/annevk",
+      "followers_url": "https://api.github.com/users/annevk/followers",
+      "following_url": "https://api.github.com/users/annevk/following{/other_user}",
+      "gists_url": "https://api.github.com/users/annevk/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/annevk/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/annevk/subscriptions",
+      "organizations_url": "https://api.github.com/users/annevk/orgs",
+      "repos_url": "https://api.github.com/users/annevk/repos",
+      "events_url": "https://api.github.com/users/annevk/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/annevk/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
     "reactions": {
       "url": "https://api.github.com/repos/WebKit/standards-positions/issues/464/reactions",
       "total_count": 6,
@@ -74746,7 +74849,7 @@
     },
     "timeline_url": "https://api.github.com/repos/WebKit/standards-positions/issues/464/timeline",
     "performed_via_github_app": null,
-    "state_reason": "reopened",
+    "state_reason": "completed",
     "pinned_comment": null
   },
   {
@@ -77739,6 +77842,17 @@
     },
     "labels": [
       {
+        "id": 4278032572,
+        "node_id": "LA_kwDOHk513M7-_Zi8",
+        "url": "https://api.github.com/repos/WebKit/standards-positions/labels/invalid",
+        "name": "invalid",
+        "color": "750787",
+        "default": true,
+        "description": "Not an actionable request",
+        "archived_at": null,
+        "archived_by": null
+      },
+      {
         "id": 4281606586,
         "node_id": "LA_kwDOHk513M7_NCG6",
         "url": "https://api.github.com/repos/WebKit/standards-positions/labels/topic:%20svg",
@@ -77761,19 +77875,23 @@
         "archived_by": null
       }
     ],
-    "state": "open",
+    "state": "closed",
     "locked": false,
     "assignees": [],
     "milestone": null,
-    "comments": 1,
+    "comments": 2,
     "created_at": "2025-05-07T17:50:14Z",
-    "updated_at": "2025-05-14T19:31:13Z",
-    "closed_at": null,
+    "updated_at": "2026-12-02T13:39:30Z",
+    "closed_at": "2026-12-02T13:39:30Z",
     "assignee": null,
     "author_association": "NONE",
     "issue_field_values": [],
     "type": null,
-    "status": null,
+    "status": {
+      "id": 6,
+      "name": "Not planned",
+      "category": "not_planned"
+    },
     "active_lock_reason": null,
     "sub_issues_summary": {
       "total": 0,
@@ -77787,7 +77905,27 @@
       "total_blocking": 0
     },
     "body": "### WebKittens\n\n_No response_\n\n### Title of the proposal\n\nSupport async attribute on svg <script> element\n\n### URL to the spec\n\nhttps://svgwg.org/svg2-draft/interact.html#ScriptElement\n\n### URL to the spec's repository\n\n_No response_\n\n### Issue Tracker URL\n\nhttps://issues.chromium.org/issues/40067618\n\n### Explainer URL\n\n_No response_\n\n### TAG Design Review URL\n\n_No response_\n\n### Mozilla standards-positions issue URL\n\n_No response_\n\n### WebKit Bugzilla URL\n\nhttps://bugs.webkit.org/show_bug.cgi?id=75659\n\n### Radar URL\n\n_No response_\n\n### Description\n\nThe SVGScriptElement interface in SVG 2.0 introduces the async attribute, similar to the HTMLScriptElement. This attribute allows scripts to be executed asynchronously, improving the performance and responsiveness of web applications that utilize SVG.\n\nNote that Firefox already supports async attribute in SVG script element, and this feature has a fairly good ask as per the Chromium issue [40313130](https://issues.chromium.org/issues/40067618).",
-    "closed_by": null,
+    "closed_by": {
+      "login": "annevk",
+      "id": 1544111,
+      "node_id": "MDQ6VXNlcjE1NDQxMTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1544111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/annevk",
+      "html_url": "https://github.com/annevk",
+      "followers_url": "https://api.github.com/users/annevk/followers",
+      "following_url": "https://api.github.com/users/annevk/following{/other_user}",
+      "gists_url": "https://api.github.com/users/annevk/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/annevk/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/annevk/subscriptions",
+      "organizations_url": "https://api.github.com/users/annevk/orgs",
+      "repos_url": "https://api.github.com/users/annevk/repos",
+      "events_url": "https://api.github.com/users/annevk/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/annevk/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
     "reactions": {
       "url": "https://api.github.com/repos/WebKit/standards-positions/issues/490/reactions",
       "total_count": 0,
@@ -77802,7 +77940,7 @@
     },
     "timeline_url": "https://api.github.com/repos/WebKit/standards-positions/issues/490/timeline",
     "performed_via_github_app": null,
-    "state_reason": null,
+    "state_reason": "not_planned",
     "pinned_comment": null
   },
   {
@@ -92687,7 +92825,7 @@
     "milestone": null,
     "comments": 0,
     "created_at": "2026-02-27T13:35:30Z",
-    "updated_at": "2026-02-27T13:41:45Z",
+    "updated_at": "2026-12-03T00:39:52Z",
     "closed_at": "2026-02-27T13:41:37Z",
     "assignee": null,
     "author_association": "NONE",
@@ -92706,7 +92844,7 @@
       "blocking": 0,
       "total_blocking": 0
     },
-    "body": null,
+    "body": "no no not spam, are you my spam watcher, thank u but i mean my words as my webkit blocks far to many sites, so Definitly not Spam, i meme spam to u might b a falvoured jam, i dont put words in ur mouth, so thank u but no thank u, NOT Spam at all\ud83d\ude06\ud83e\udd23",
     "closed_by": {
       "login": "annevk",
       "id": 1544111,
@@ -93682,8 +93820,8 @@
     "closed_by": null,
     "reactions": {
       "url": "https://api.github.com/repos/WebKit/standards-positions/issues/630/reactions",
-      "total_count": 6,
-      "+1": 6,
+      "total_count": 7,
+      "+1": 7,
       "-1": 0,
       "laugh": 0,
       "hooray": 0,
@@ -104487,9 +104625,9 @@
     "locked": false,
     "assignees": [],
     "milestone": null,
-    "comments": 0,
+    "comments": 2,
     "created_at": "2026-10-27T19:37:53Z",
-    "updated_at": "2026-10-27T19:38:38Z",
+    "updated_at": "2026-12-03T19:58:34Z",
     "closed_at": null,
     "assignee": null,
     "author_association": "NONE",
@@ -105445,20 +105583,83 @@
     "labels": [],
     "state": "open",
     "locked": false,
-    "assignees": [],
+    "assignees": [
+      {
+        "login": "fantasai",
+        "id": 725717,
+        "node_id": "MDQ6VXNlcjcyNTcxNw==",
+        "avatar_url": "https://avatars.githubusercontent.com/u/725717?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/fantasai",
+        "html_url": "https://github.com/fantasai",
+        "followers_url": "https://api.github.com/users/fantasai/followers",
+        "following_url": "https://api.github.com/users/fantasai/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fantasai/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/fantasai/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fantasai/subscriptions",
+        "organizations_url": "https://api.github.com/users/fantasai/orgs",
+        "repos_url": "https://api.github.com/users/fantasai/repos",
+        "events_url": "https://api.github.com/users/fantasai/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/fantasai/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      {
+        "login": "marcoscaceres",
+        "id": 870154,
+        "node_id": "MDQ6VXNlcjg3MDE1NA==",
+        "avatar_url": "https://avatars.githubusercontent.com/u/870154?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/marcoscaceres",
+        "html_url": "https://github.com/marcoscaceres",
+        "followers_url": "https://api.github.com/users/marcoscaceres/followers",
+        "following_url": "https://api.github.com/users/marcoscaceres/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marcoscaceres/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/marcoscaceres/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marcoscaceres/subscriptions",
+        "organizations_url": "https://api.github.com/users/marcoscaceres/orgs",
+        "repos_url": "https://api.github.com/users/marcoscaceres/repos",
+        "events_url": "https://api.github.com/users/marcoscaceres/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/marcoscaceres/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    ],
     "milestone": null,
-    "comments": 0,
+    "comments": 1,
     "created_at": "2026-12-01T10:58:45Z",
-    "updated_at": "2026-12-01T11:02:38Z",
+    "updated_at": "2026-12-03T18:43:13Z",
     "closed_at": null,
-    "assignee": null,
+    "assignee": {
+      "login": "marcoscaceres",
+      "id": 870154,
+      "node_id": "MDQ6VXNlcjg3MDE1NA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/870154?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/marcoscaceres",
+      "html_url": "https://github.com/marcoscaceres",
+      "followers_url": "https://api.github.com/users/marcoscaceres/followers",
+      "following_url": "https://api.github.com/users/marcoscaceres/following{/other_user}",
+      "gists_url": "https://api.github.com/users/marcoscaceres/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/marcoscaceres/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/marcoscaceres/subscriptions",
+      "organizations_url": "https://api.github.com/users/marcoscaceres/orgs",
+      "repos_url": "https://api.github.com/users/marcoscaceres/repos",
+      "events_url": "https://api.github.com/users/marcoscaceres/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/marcoscaceres/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
     "author_association": "NONE",
     "issue_field_values": [],
     "type": null,
     "status": {
-      "id": 2,
-      "name": "Backlog",
-      "category": "backlog"
+      "id": 3,
+      "name": "Todo",
+      "category": "planned"
     },
     "active_lock_reason": null,
     "sub_issues_summary": {
@@ -105472,7 +105673,7 @@
       "blocking": 0,
       "total_blocking": 0
     },
-    "body": "### WebKittens\n\n_No response_\n\n### Title of the proposal\n\nWeb Haptics API\n\n### URL to the spec\n\nhttps://github.com/WICG/web-haptics\n\n### URL to the spec's repository\n\nhttps://github.com/WICG/web-haptics\n\n### Issue Tracker URL\n\n_No response_\n\n### Explainer URL\n\nhttps://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/Haptics/explainer.md\n\n### TAG Design Review URL\n\nhttps://github.com/w3ctag/design-reviews/issues/1284\n\n### Mozilla standards-positions issue URL\n\n_No response_\n\n### WebKit Bugzilla URL\n\n_No response_\n\n### Radar URL\n\nFB25805560 (Feedback Assistant)\n\n### Description\n\nThe Web Haptics API (incubating in WICG, from Microsoft) is a small, semantic haptics API: `navigator.playHaptics(effect, intensity)` and a nested CSS `@haptic` at-rule, with four named effects (`hint`, `edge`, `tick`, `align`). It needs sticky user activation, can't query hardware, and leaves the native mapping to the user agent (on iOS, the explainer maps `tick` to a selection feedback and `align` to a rigid impact). It's aimed at feedback immediately after user input, not notifications.\n\nWe'd like WebKit's position on it. WebKit opposed the Vibration API (#267) over device independence, unclear use cases, power, annoyance and portability. This proposal seems to answer most of those: named intents rather than raw durations, no notification use, user activation required, and the platform's own haptics and settings underneath.\n\n**Our use case.** We build a web app whose iOS app uses UIKit's feedback generators for a handful of moments. We'd like the web version to feel the same on an iPhone:\n- a tick as a pull-down crosses its threshold, then an impact as the page snaps (`tick`, `align`);\n- an impact when a swipe on a list row is let go past its line (`align`);\n- an impact when pull-to-refresh is let go (`edge`);\n- a tick when a switch is flipped (`tick`).\n\nAll but the last happen during a drag or as a finger lifts, so no click event is involved.\n\n**Why now.** Until iOS 26.5, sites approximated this by calling `click()` on a `<label>` for a hidden `<input type=checkbox switch>`. WebKit rightly closed that hole (https://github.com/WebKit/WebKit/pull/65327). Today a site can only get the switch's system tick on a direct tap on a switch, and gesture feedback on iOS isn't possible from the web. Libraries such as web-haptics, and the apps using them (Flarum, for one), lost iOS haptics. A sanctioned, gesture-gated API would replace those hacks with something the user agent controls.\n",
+    "body": "### WebKittens\n\n@marcoscaceres, @fantasai\n\n### Title of the proposal\n\nWeb Haptics API\n\n### URL to the spec\n\nhttps://github.com/WICG/web-haptics\n\n### URL to the spec's repository\n\nhttps://github.com/WICG/web-haptics\n\n### Issue Tracker URL\n\n_No response_\n\n### Explainer URL\n\nhttps://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/Haptics/explainer.md\n\n### TAG Design Review URL\n\nhttps://github.com/w3ctag/design-reviews/issues/1284\n\n### Mozilla standards-positions issue URL\n\n_No response_\n\n### WebKit Bugzilla URL\n\n_No response_\n\n### Radar URL\n\nFB25805560 (Feedback Assistant)\n\n### Description\n\nThe Web Haptics API (incubating in WICG, from Microsoft) is a small, semantic haptics API: `navigator.playHaptics(effect, intensity)` and a nested CSS `@haptic` at-rule, with four named effects (`hint`, `edge`, `tick`, `align`). It needs sticky user activation, can't query hardware, and leaves the native mapping to the user agent (on iOS, the explainer maps `tick` to a selection feedback and `align` to a rigid impact). It's aimed at feedback immediately after user input, not notifications.\n\nWe'd like WebKit's position on it. WebKit opposed the Vibration API (#267) over device independence, unclear use cases, power, annoyance and portability. This proposal seems to answer most of those: named intents rather than raw durations, no notification use, user activation required, and the platform's own haptics and settings underneath.\n\n**Our use case.** We build a web app whose iOS app uses UIKit's feedback generators for a handful of moments. We'd like the web version to feel the same on an iPhone:\n- a tick as a pull-down crosses its threshold, then an impact as the page snaps (`tick`, `align`);\n- an impact when a swipe on a list row is let go past its line (`align`);\n- an impact when pull-to-refresh is let go (`edge`);\n- a tick when a switch is flipped (`tick`).\n\nAll but the last happen during a drag or as a finger lifts, so no click event is involved.\n\n**Why now.** Until iOS 26.5, sites approximated this by calling `click()` on a `<label>` for a hidden `<input type=checkbox switch>`. WebKit rightly closed that hole (https://github.com/WebKit/WebKit/pull/65327). Today a site can only get the switch's system tick on a direct tap on a switch, and gesture feedback on iOS isn't possible from the web. Libraries such as web-haptics, and the apps using them (Flarum, for one), lost iOS haptics. A sanctioned, gesture-gated API would replace those hacks with something the user agent controls.\n",
     "closed_by": null,
     "reactions": {
       "url": "https://api.github.com/repos/WebKit/standards-positions/issues/747/reactions",
