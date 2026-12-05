@@ -3030,30 +3030,6 @@
     "radar": null
   },
   {
-    "id": "https://github.com/WebKit/standards-positions/issues/173",
-    "position": "blocked",
-    "venues": [
-      "Other"
-    ],
-    "concerns": [],
-    "topics": [
-      "html",
-      "markup",
-      "loading",
-      "privacy",
-      "security"
-    ],
-    "title": "Fenced frames",
-    "url": "https://wicg.github.io/fenced-frame/",
-    "github": "https://github.com/wicg/fenced-frame",
-    "issues": null,
-    "explainer": "https://github.com/WICG/fenced-frame/tree/master/explainer",
-    "tag": "https://github.com/w3ctag/design-reviews/issues/735",
-    "mozilla": "https://github.com/mozilla/standards-positions/issues/781",
-    "bugzilla": null,
-    "radar": null
-  },
-  {
     "id": "https://github.com/WebKit/standards-positions/issues/174",
     "position": "support",
     "venues": [
